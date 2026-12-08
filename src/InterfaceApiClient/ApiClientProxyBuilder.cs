@@ -49,7 +49,7 @@ namespace InterfaceApiClient
             // each interface has a constructor that takes IApiClientProxy as parameter
             // every method call takes its method info, parameter array and passes it to IApiClientProxy alongside its own type
 
-            MethodInfo createDispatch = typeof(DispatchProxy).GetMethod(nameof(DispatchProxy.Create))!;
+            MethodInfo createDispatch = typeof(DispatchProxy).GetMethod(nameof(DispatchProxy.Create), 2, Type.EmptyTypes)!;
 
             foreach(var type in _pendingInterfaceTypes)
             {
