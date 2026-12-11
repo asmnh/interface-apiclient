@@ -1,4 +1,7 @@
 # Interface API client
+
+[Refit does it better](https://github.com/reactiveui/refit)
+
 .NET 5 for on-the-fly generation of HTTP API client from interface definition with metadata.
 
 See sample projects for usage samples.
